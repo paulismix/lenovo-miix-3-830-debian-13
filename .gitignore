@@ -1,0 +1,17 @@
+# Large / generated
+iso/
+*.iso
+*.img
+
+# Private, device-specific data (never publish)
+MEMORY.md
+logs/
+photos/
+firmware/
+miix3-info-*.txt
+
+# Local tooling
+.claude/
+.DS_Store
+__pycache__/
+*.pyc
